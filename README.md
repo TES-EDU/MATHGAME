@@ -1,15 +1,3 @@
-# TES 산성비 연산 게임
-
-## 개발 기여
-
-**[maji-tenshi](https://github.com/maji-tenshi)**
-
-학년별 연산 문제와 게임 화면을 구현하고, 학생 로그인과 선생님의 반별 성적 조회 기능을 개발했습니다.
-
-[연산 게임](src/components/screens/GameScreen.tsx) · [반별 성적](src/components/screens/admin/MathAdminPage.tsx)
-
----
-
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -83,3 +71,5 @@ export default defineConfig([
   },
 ])
 ```
+
+Developed by [maji-tenshi](https://github.com/maji-tenshi)
